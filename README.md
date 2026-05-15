@@ -1,133 +1,93 @@
-# 🧾 Namma Santhe Ledger – Android App
-
-A simple and efficient Android application built for small vendors and shop owners to manage daily transactions digitally. The app focuses on clean design, fast performance, and easy record keeping.
-
----
-
-## 🚀 Features
-
-• 📱 Clean and simple UI
-• 🔐 User login system
-• ➕ Add customer transactions
-• 📊 Transaction history tracking
-• ⏰ Weekly reminder notifications
-• 👤 Profile management
-• ⚙️ Settings management
-
----
-
-## 🛠️ Tech Stack
-
-• Language: Kotlin
-• Architecture: MVVM
-• UI: XML Layouts
-• Background Tasks: WorkManager
-• Notifications: Broadcast Receiver
-• Storage: Shared Preferences and Local Storage
-
----
-
-## 📂 Project Structure
-
-com.example.nammasantheledger
-
-ui/ → Activities and UI logic
-data/ → Models and storage handling
-adapter/ → List adapters
-utils/ → Helper classes
-
----
-
-## ⚙️ Setup Instructions
-
-### Clone the Repository
-
-git clone [https://github.com/malikarshid01430-byte/NammaSantheLedger.git](https://github.com/malikarshid01430-byte/NammaSantheLedger.git)
-
----
-
-### Or Download ZIP
-
-1. Go to the repository on GitHub
-2. Click Code
-3. Click Download ZIP
-4. Locate the downloaded ZIP file
-5. Right click the file
-6. Select Extract Here or Extract to folder
-7. Open the extracted folder
-
----
-
-### Import into Android Studio
-
-1. Open Android Studio
-2. Click Open
-3. Select the extracted project folder
-4. Wait for Gradle sync to complete
-5. Click Run to launch the app
-
----
-
-## 📦 Modules
-
-LoginActivity
-Handles user login
-
-MainActivity
-Main dashboard for managing transactions
-
-ProfileActivity
-Manages user profile details
-
-SettingsActivity
-Handles app settings
-
-ReminderReceiver
-Triggers reminder notifications
-
-WeeklyReminderWorker
-Schedules weekly reminders
-
----
-
-## 🎯 Purpose
-
-This app helps small businesses replace manual notebooks with digital records. You can manage transactions faster and keep data organized.
-
----
-
-## 🔮 Future Improvements
-
-• Firebase integration
-• Cloud backup
-• PDF report export
-• Search and filter options
-• Dark mode
-• Multi language support
-
----
-
-## 🤝 Contributing
-
-Fork the repository
-Create a new branch
-Make changes and commit
-Push and create a pull request
-
----
-
-## 📄 License
-
-MIT License
-
----
-
-## 👨‍💻 Author
-
-Developed by Arshid Ahmad Malik
-
----
-
-## ⭐ Support
-
-If you find this project useful, give it a star
+Namma-Santhe Ledger – (Finance) 
+Ankita  Annappa  NAIK 
+1. Introduction 
+Namma-Santhe Ledger is a simple Android application designed to help small vendors manage credit 
+transactions digitally. It replaces traditional paper-based record keeping. The app enables quick transaction 
+entry, tracks dues and payments, and works offline to support rural users 
+2. Problem Statement 
+Small vendors struggle to track credit using paper records, leading to errors and losses. 
+A digital solution is needed to manage transactions efficiently and accurately. 
+3. Objectives 
+• Develop a user-friendly Android app 
+• Replace paper records with digital ledger 
+• Enable quick transaction entry  
+• Track dues and payments accurately
+• Provide easy customer search 
+• Ensure full offline functionality 
+• Reduce financial losses  
+4. Scope 
+In Scope 
+• Manage customer details 
+• Record credit transactions 
+• Record payments 
+• Display total balance 
+• View transaction history 
+• Search customers 
+• Work completely offline  
+5. Functional Requirements 
+1. Add new customers 
+2. Store customer details 
+3. Add credit transactions 
+4. Record payments 
+5. Display total balance 
+6. Show transaction history 
+7. Search customers 
+8. Update data in real time 
+9. The system shall provide search and filter options 
+6. Non-Functional Requirements 
+• Performance: Fast performance (2–3 seconds loading) 
+• Reliability: Reliable system without crashes 
+• Security: Secure data storage 
+• Usability: Simple and easy-to-use interface 
+• Scalability: Scalable for more users and data 
+• Compatibility: Compatible with Android 9 and above 
+7. User Requirements 
+Vendor (User) Requirements: 
+• Add and manage customers 
+• Enter credit transactions quickly 
+• Record payments easily 
+• View total dues clearly 
+Customer (Indirect User) Requirements: 
+• Clear tracking of dues and payments 
+• Transparent transaction records 
+• Receive reminders (future scope) 
+8. System Requirements 
+Hardware Requirements: 
+• Android smartphone with Basic storage 
+Software Requirements: 
+• Android OS (version 9 or above) 
+• Internet connection for real-time data 
+• Kotlin programming language 
+• Room Database 
+• Jetpack Compose  
+9. Data Requirements 
+Customer Data: 
+• Name and phone number 
+• Unique ID 
+• Credit and payment amount 
+• Transaction type  
+• Date and time 
+• Linked customer 
+• QR Code Data 
+• Images 
+User Table: 
+• User ID 
+• Name 
+• Email 
+• Preferences 
+Review Table: 
+• Customer data accuracy and completeness 
+• Transaction data entry (credit and payment) 
+• Data storage in Room Database 
+• Balance calculation correctness 
+• Rating 
+10. Constraints 
+• Android-only platform 
+• Must work offline 
+• Limited storage 
+• Simple UI requirement 
+11. Expected Outcome 
+The Namma-Santhe Ledger app is expected to simplify credit management for small vendors by digitizing 
+transactions and improving accuracy. It will help track customer dues efficiently, reduce financial losses, and 
+enhance financial awareness. The user-friendly interface and offline functionality will ensure easy adoption, 
+contributing to better business management and digital inclusion in rural areas. 
